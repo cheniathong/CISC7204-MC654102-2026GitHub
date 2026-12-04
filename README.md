@@ -6,9 +6,8 @@
 
 ## Coursework
 
-- [Assignment 01](./Assignment%2001)
-
-- [Assignment 02](./Assignment%2002)
+- [Assignment 01](https://github.com/cheniathong/CISC7204-MC654102-2026GitHub/tree/main/Assignment%2001)
+- [Assignment 02](https://github.com/cheniathong/CISC7204-MC654102-2026GitHub/tree/main/Assignment%2002)
 
 ## Semester Project
 
