@@ -7,3 +7,11 @@
 ## Coursework
 
 - [Assignment 01](./Assignment%2001)
+
+- [Assignment 02](./Assignment%2002)
+
+## Semester Project
+
+[Attacking and Defensive Profiles in the Premier League](https://github.com/FAFH1/cisc7204-class-g-team-02)
+
+My contribution was designing and validating the rule for selecting clubs that finished with equal points.
