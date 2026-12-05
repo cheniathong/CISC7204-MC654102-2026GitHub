@@ -30,7 +30,7 @@ I designed and validated the rule for selecting clubs that finished on equal poi
 ![Bar chart comparing home and away points for the 20 Premier League clubs](https://raw.githubusercontent.com/FAFH1/cisc7204-class-g-team-02/main/figures/home-away-points.png)
 
 **Finding**  
-Chelsea and Fulham both finished on 52 points. Chelsea earned 26 points at home and 26 away. Fulham earned 35 at home and 17 away.
+Chelsea and Fulham both finished on 52 points. Chelsea earned 26 points at home and 26 away. Fulham earned 35 at home and 17 away. In Step 18 of our notebook, Chelsea finished with a goal difference of +6 and Fulham with −4.
 
 **Limitation**  
 The analysis covers one league and one season. Explaining what caused the observed differences would require a separate analysis.
